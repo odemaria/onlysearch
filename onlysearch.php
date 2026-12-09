@@ -3,7 +3,7 @@
  * Plugin Name:       OnlySearch
  * Plugin URI:        https://github.com/odemaria/onlysearch
  * Description:       Instant product search for WooCommerce. Builds a small static index of your catalog and searches it in the visitor's browser: no server request per keystroke.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            OnlySearch contributors
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'ONLYSEARCH_VERSION', '0.1.0' );
+define( 'ONLYSEARCH_VERSION', '0.1.1' );
 define( 'ONLYSEARCH_FILE', __FILE__ );
 define( 'ONLYSEARCH_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ONLYSEARCH_URL', plugin_dir_url( __FILE__ ) );

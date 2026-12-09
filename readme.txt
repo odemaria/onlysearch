@@ -4,7 +4,7 @@ Tags: woocommerce, search, product search, instant search, ajax search
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -32,6 +32,9 @@ OnlySearch builds a small JSON index of your products, about 20 KB per 100 produ
 3. Optional: adjust colors and texts in WooCommerce → OnlySearch.
 
 == Changelog ==
+
+= 0.1.1 =
+* Fix: theme button styles (e.g. a black square submit button) no longer override the search buttons.
 
 = 0.1.0 =
 * First version.
