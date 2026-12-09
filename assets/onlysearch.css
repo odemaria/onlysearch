@@ -1,0 +1,302 @@
+/* OnlySearch: colors come from the settings page through these variables. */
+.onlysearch {
+	--onlysearch-accent: #2271b1;
+	--onlysearch-text: #1d2327;
+	--onlysearch-muted: #646970;
+	--onlysearch-bg: #fff;
+	--onlysearch-hover: rgba(0, 0, 0, 0.05);
+	--onlysearch-radius: 10px;
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	color: var(--onlysearch-text);
+	font-size: 15px;
+	line-height: 1.35;
+	text-align: left;
+}
+
+.onlysearch--bar {
+	display: flex;
+	width: 100%;
+}
+
+/* Reset theme button styles inside the widget. */
+.onlysearch button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0;
+	padding: 6px;
+	min-width: 0;
+	min-height: 0;
+	border: 0;
+	border-radius: 999px;
+	background: transparent;
+	box-shadow: none;
+	color: var(--onlysearch-accent);
+	line-height: 1;
+	cursor: pointer;
+	text-transform: none;
+}
+
+.onlysearch button:hover,
+.onlysearch button:focus {
+	background: var(--onlysearch-hover);
+	color: var(--onlysearch-accent);
+}
+
+.onlysearch button:focus-visible,
+.onlysearch__input:focus-visible {
+	outline: 2px solid var(--onlysearch-accent);
+	outline-offset: 2px;
+}
+
+.onlysearch svg {
+	display: block;
+	width: 20px;
+	height: 20px;
+}
+
+/* ---------- Panel ---------- */
+
+.onlysearch--icon .onlysearch__panel {
+	display: none;
+	position: absolute;
+	top: calc(100% + 10px);
+	right: 0;
+	z-index: 99999;
+	width: min(460px, 92vw);
+	padding: 10px;
+	border-radius: var(--onlysearch-radius);
+	background: var(--onlysearch-bg);
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.onlysearch--icon.is-open .onlysearch__panel {
+	display: block;
+}
+
+.onlysearch--align-left .onlysearch__panel {
+	right: auto;
+	left: 0;
+}
+
+.onlysearch--bar .onlysearch__panel {
+	position: relative;
+	width: 100%;
+}
+
+/* ---------- Field ---------- */
+
+.onlysearch__form {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	margin: 0;
+	padding: 2px 4px 2px 14px;
+	border: 2px solid var(--onlysearch-accent);
+	border-radius: 999px;
+	background: var(--onlysearch-bg);
+}
+
+.onlysearch .onlysearch__input {
+	flex: 1;
+	min-width: 0;
+	height: 38px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+	box-shadow: none;
+	color: var(--onlysearch-text);
+	font: inherit;
+	outline: none;
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+.onlysearch .onlysearch__input::placeholder {
+	color: var(--onlysearch-muted);
+	opacity: 0.8;
+}
+
+.onlysearch__input::-webkit-search-cancel-button {
+	cursor: pointer;
+}
+
+.onlysearch__close {
+	display: none !important;
+}
+
+/* ---------- Results ---------- */
+
+.onlysearch__results {
+	max-height: min(70vh, 560px);
+	margin: 8px 0 0;
+	padding: 0;
+	overflow-y: auto;
+	list-style: none;
+	overscroll-behavior: contain;
+}
+
+.onlysearch__results[hidden] {
+	display: none;
+}
+
+.onlysearch--bar .onlysearch__results {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	right: 0;
+	z-index: 99999;
+	padding: 6px;
+	border-radius: var(--onlysearch-radius);
+	background: var(--onlysearch-bg);
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+.onlysearch__item,
+.onlysearch__more,
+.onlysearch__message {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.onlysearch__link {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 8px 10px;
+	border-radius: 8px;
+	color: var(--onlysearch-text);
+	text-decoration: none;
+}
+
+.onlysearch__item.is-active .onlysearch__link,
+.onlysearch__link:hover {
+	background: var(--onlysearch-hover);
+	color: var(--onlysearch-text);
+	text-decoration: none;
+}
+
+.onlysearch__thumb {
+	flex: none;
+	width: 48px;
+	height: 48px;
+	border-radius: 6px;
+	object-fit: contain;
+	background: #fff;
+}
+
+.onlysearch__body {
+	flex: 1;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.onlysearch__name mark {
+	padding: 0;
+	background: none;
+	color: var(--onlysearch-accent);
+	font-weight: 600;
+}
+
+.onlysearch__badge {
+	align-self: flex-start;
+	padding: 1px 8px;
+	border-radius: 999px;
+	background: #f0f0f1;
+	color: var(--onlysearch-muted);
+	font-size: 12px;
+}
+
+.onlysearch__price {
+	flex: none;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.onlysearch__price del {
+	color: var(--onlysearch-muted);
+	font-weight: 400;
+	font-size: 0.9em;
+}
+
+.is-out-of-stock .onlysearch__thumb,
+.is-out-of-stock .onlysearch__price {
+	opacity: 0.55;
+}
+
+.onlysearch__more a {
+	display: block;
+	margin-top: 4px;
+	padding: 10px;
+	border-top: 1px solid rgba(0, 0, 0, 0.08);
+	color: var(--onlysearch-accent);
+	font-weight: 600;
+	text-align: center;
+	text-decoration: none;
+}
+
+.onlysearch__more a:hover {
+	text-decoration: underline;
+}
+
+.onlysearch__message {
+	padding: 14px 10px;
+	color: var(--onlysearch-muted);
+	text-align: center;
+}
+
+.onlysearch .screen-reader-text {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+/* ---------- Phones: the icon opens a full-screen search ---------- */
+
+@media (max-width: 767px) {
+	.onlysearch--icon .onlysearch__panel {
+		position: fixed;
+		inset: 0;
+		width: auto;
+		padding: 12px;
+		border-radius: 0;
+		box-shadow: none;
+	}
+
+	.onlysearch--icon .onlysearch__close {
+		display: inline-flex !important;
+	}
+
+	/* The close button is enough: hide the browser's own clear "×". */
+	.onlysearch--icon .onlysearch__input::-webkit-search-cancel-button {
+		-webkit-appearance: none;
+		appearance: none;
+	}
+
+	.onlysearch--icon .onlysearch__results {
+		max-height: calc(100vh - 80px);
+		max-height: calc(100dvh - 80px);
+	}
+
+	.onlysearch .onlysearch__input {
+		font-size: 16px; /* Avoids iOS zooming into the field. */
+	}
+
+	html.onlysearch-locked,
+	html.onlysearch-locked body {
+		overflow: hidden;
+	}
+}

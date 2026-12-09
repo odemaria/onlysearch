@@ -1,0 +1,153 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: OnlySearch 0.1.0\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: onlysearch\n"
+
+msgid "%d is replaced by the number of results."
+msgstr "%d se reemplaza por la cantidad de resultados."
+
+msgid "%d results available. Use the up and down arrows to browse them."
+msgstr "%d resultados disponibles. Usa las flechas arriba y abajo para recorrerlos."
+
+msgid "%s is replaced by what the visitor typed."
+msgstr "%s se reemplaza por lo que escribió el visitante."
+
+msgid "A small size keeps results fast. Changing it rebuilds the index."
+msgstr "Un tamaño pequeño mantiene los resultados rápidos. Al cambiarlo se regenera el índice."
+
+msgid "Accent color"
+msgstr "Color principal"
+
+msgid "Add a Shortcode block or widget wherever you want the search (header, menu, shop page) with one of these:"
+msgstr "Agrega un bloque o widget Shortcode donde quieras el buscador (cabecera, menú, página de la tienda) con uno de estos:"
+
+msgid "Close search"
+msgstr "Cerrar búsqueda"
+
+msgid "Could not write the index file in the uploads folder. Using the slower REST endpoint instead."
+msgstr "No se pudo escribir el archivo del índice en la carpeta uploads. Se usa en su lugar la API REST, que es más lenta."
+
+msgid "File"
+msgstr "Archivo"
+
+msgid "Hide them"
+msgstr "Ocultarlos"
+
+msgid "How to use it"
+msgstr "Cómo usarlo"
+
+msgid "Icon, border and highlighted words."
+msgstr "Ícono, borde y palabras destacadas."
+
+msgid "Image size"
+msgstr "Tamaño de imagen"
+
+msgid "Index rebuilt."
+msgstr "Índice regenerado."
+
+msgid "Index status"
+msgstr "Estado del índice"
+
+msgid "Instant product search: the catalog is saved as a small file that the visitor's browser downloads once, so results appear while typing without asking the server each time."
+msgstr "Búsqueda instantánea de productos: el catálogo se guarda en un archivo pequeño que el navegador del visitante descarga una sola vez, así los resultados aparecen mientras escribe sin consultar al servidor cada vez."
+
+msgid "Last built"
+msgstr "Última generación"
+
+msgid "Leave a field empty to use the default text in your site's language."
+msgstr "Deja un campo vacío para usar el texto predeterminado en el idioma de tu sitio."
+
+msgid "Loading…"
+msgstr "Cargando…"
+
+msgid "No products found for “%s”"
+msgstr "No encontramos productos para «%s»"
+
+msgid "No results"
+msgstr "Sin resultados"
+
+msgid "Not built yet"
+msgstr "Aún no se genera"
+
+msgid "OnlySearch needs WooCommerce to be installed and active."
+msgstr "OnlySearch necesita que WooCommerce esté instalado y activo."
+
+msgid "Out of stock"
+msgstr "Sin stock"
+
+msgid "Out-of-stock label"
+msgstr "Etiqueta sin stock"
+
+msgid "Out-of-stock products"
+msgstr "Productos sin stock"
+
+msgid "Placeholder"
+msgstr "Texto de ejemplo del campo"
+
+msgid "Products indexed"
+msgstr "Productos indexados"
+
+msgid "Rebuild index now"
+msgstr "Regenerar índice ahora"
+
+msgid "Results shown"
+msgstr "Resultados que se muestran"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Search is not available right now. Press Enter to search."
+msgstr "La búsqueda no está disponible en este momento. Presiona Enter para buscar."
+
+msgid "Search products"
+msgstr "Buscar productos"
+
+msgid "Search products…"
+msgstr "Buscar productos…"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Show them last, marked as out of stock"
+msgstr "Mostrarlos al final, marcados como sin stock"
+
+msgid "Show them mixed with the rest"
+msgstr "Mostrarlos mezclados con el resto"
+
+msgid "Size / build time"
+msgstr "Tamaño / tiempo de generación"
+
+msgid "Start searching after"
+msgstr "Empezar a buscar desde"
+
+msgid "Text color"
+msgstr "Color del texto"
+
+msgid "Texts"
+msgstr "Textos"
+
+msgid "The index updates by itself when a product is created, edited, deleted or changes price or stock, and once an hour as a safety net."
+msgstr "El índice se actualiza solo cuando un producto se crea, edita, elimina o cambia de precio o stock, y además una vez por hora por seguridad."
+
+msgid "View all link"
+msgstr "Enlace «ver todos»"
+
+msgid "View all results (%d)"
+msgstr "Ver todos los resultados (%d)"
+
+msgid "You are not allowed to do this."
+msgstr "No tienes permiso para hacer esto."
+
+msgid "a magnifier icon that opens the search box (full screen on phones)."
+msgstr "una lupa que abre el buscador (en pantalla completa en celulares)."
+
+msgid "characters"
+msgstr "caracteres"
+
+msgid "the search box always visible."
+msgstr "el buscador siempre visible."
