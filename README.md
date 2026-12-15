@@ -2,6 +2,8 @@
 
 Free, instant product search for WooCommerce.
 
+**[Download the latest version](https://github.com/odemaria/onlysearch/releases/latest)** (the `onlysearch-x.y.z.zip` file) and upload it in WordPress → Plugins → Add New → Upload Plugin.
+
 Most search plugins send one request to your server per keystroke, and every request boots WordPress. On shared hosting that is 1–3 seconds per search, and it fails completely when the server has a bad moment.
 
 OnlySearch works differently:
@@ -85,6 +87,12 @@ docker compose up -d
 docker compose run --rm cli sh /setup.sh
 # → http://localhost:8095/prueba-buscador/   (admin / admin)
 ```
+
+## Credits
+
+Made by [HDTI](https://hdti.cl), a software consultancy in Chile. OnlySearch runs in production on a WooCommerce veterinary store.
+
+Need help with WooCommerce or custom software? [hdti.cl](https://hdti.cl)
 
 ## License
 
